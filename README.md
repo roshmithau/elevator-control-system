@@ -87,7 +87,3 @@ Files edited:
 - Add unit tests for `Elevator` (boardPassengers, validateFloor) and for request handling.
 - Wire `LogFileUtil` to write logs to a file if you want persistent logs instead of console-only.
 
-If you want, I can also add a sample test driver that enqueues deterministic requests so you can observe repeatable behavior.
-
----
-Generated: October 27, 2025
